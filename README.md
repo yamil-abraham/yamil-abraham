@@ -1,48 +1,33 @@
-<p><h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey there! I'm Yamil Abraham</p>
-an IT enthusiast 💻 with a serious passion for all things tech! 🚀 I've built my career around the idea that technology can truly make the world a better place, and I'm here to prove it. 😎
+## Hi, I'm Yamil Abraham
 
-I thrive on diving headfirst into challenging tech puzzles, and my knack for finding innovative solutions is what keeps me going. 🧩 Whether it's collaborating with diverse teams or tinkering with the latest gadgets, I'm all about boosting efficiency and making things happen. 🤓
+**AI Engineer · LLMs, RAG & Multi-Agent Systems** · Argentina · Remote
 
-Staying on top of the ever-evolving tech landscape is my jam, and I firmly believe that staying current with the latest trends is vital in our mission to drive positive change in society. 🌟
+I build LLM products that make it to production: RAG systems, multi-agent workflows and AI platforms used by teams at EY, Airbus and Hard Rock Hotels.
 
-My entrepreneurial spirit is the engine behind a constant flow of new ideas, and I'm committed to harnessing technology's incredible potential to not only solve problems but also create opportunities for a brighter, more connected world. 🌈💡
+- **Now:** leading an AI product from first commit to production, plus an industrial IoT data platform.
+- **Path:** firmware for EVs and IoT → computer vision at the edge → LLM products, over 7 years.
+- **How I work:** end to end, from the architecture to the conversation with the people who use it.
 
-So, let's connect and explore the endless possibilities that technology offers! 🌐🤝</h2>
+### Selected work
 
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
-<p><em>AI Engineer
-</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+| Project | What it is |
+| --- | --- |
+| [RankAbove.ai](https://yamilabraham.com/projects/rankabove) | SaaS that audits pages for SEO, AEO and GEO and tracks brand mentions per AI engine. Live product. |
+| [Enterprise LLM assistant for EY](https://yamilabraham.com/projects/ey-capital-edge) | LLM assistant and multi-agent content generators over a secure RAG layer (4M+ documents indexed). |
+| [On-premise LLM assistant for Airbus](https://yamilabraham.com/projects/airbus-onprem) | Llama models served locally so engineers query manuals with nothing leaving the network. 100% offline. |
+| [Learniverse](https://github.com/yamil-abraham/learniverse) | Open-source gamified math platform with 3D avatars and GPT-powered hints. [Live demo](https://learniverse.yamilabraham.com). |
 
-[![Linkedin: yamilabraham](https://img.shields.io/badge/-yamilabraham-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yamilabraham/)]
-![GitHub account](https://img.shields.io/github/followers/yamil-abraham?label=Follow&style=social)
+More projects and case studies at **[yamilabraham.com](https://yamilabraham.com)**, where you can also ask my AI assistant about my work.
 
-### 📫 Like to meet me?
+### Stack
 
-Email me at yamilabraham94@gmail.com
+**AI & LLMs:** RAG, multi-agent systems, LangChain, LlamaIndex, Autogen, CrewAI, LiteLLM, OpenAI / Azure OpenAI, Ollama<br>
+**Vector databases:** PgVector, Milvus / Zilliz, Qdrant, Azure AI Search<br>
+**ML & Data:** PyTorch, TensorFlow, Scikit-Learn, XGBoost, Pandas, Airflow, OpenCV<br>
+**Languages & frameworks:** Python, TypeScript, SQL, C++, FastAPI, Next.js, React<br>
+**Cloud:** AWS (Bedrock), Azure (AI Foundry, AKS), Google Vertex AI, Supabase, Vercel
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
+### Get in touch
 
-```javascript
-const anmol = {
-    pronouns: "He" | "Him",
-    code: ["Javascript", "Python", "Java"],
-    askMeAbout: ["AI", "IoT", "Industry 5.0",  "tech", "app dev", "photography", "padel", "tennis", "ski", "mountains"],
-    technologies: {
-        AI: {
-            : ["Machine Learning", "Data Science", "Computer Vision", "Data Analysis"],
-        },
-        IoT: {
-            : ["Lora", "LoRaWAN", "Asset Tracking". "Energy Monitoring", "Anomaly Detection", "Predictive Modelling"]
-        },
-        languages: ["Java", "JavaScript", "Python", "C & C++"],
-        databases: ["SQL", "ODBC"],
-        misc: ["Kafka Streams", "Azure IoT Hub", "OPC", "SCADA", "MQTT"]
-    },
-    currentFocus: "Game day or any day",
-};
-```
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
-
----
+Open to new roles and freelance projects.
+[Website](https://yamilabraham.com) · [LinkedIn](https://www.linkedin.com/in/yamilabraham/) · [Contact form](https://yamilabraham.com/#contact)
